@@ -1,0 +1,152 @@
+// Skills Section Logo's
+import htmlLogo from './assets/tech_logo/html.png';
+import javascriptLogo from './assets/tech_logo/javascript.png';
+import reactjsLogo from './assets/tech_logo/reactjs.png';
+import nodejsLogo from './assets/tech_logo/nodejs.png';
+import expressjsLogo from './assets/tech_logo/express.png';
+import mongodbLogo from './assets/tech_logo/mongodb.png';
+import cppLogo from './assets/tech_logo/cpp.png';
+import javaLogo from './assets/tech_logo/java.png';
+import pythonLogo from './assets/tech_logo/python.png';
+import gitLogo from './assets/tech_logo/git.png';
+import githubLogo from './assets/tech_logo/github.png';
+import nvidia from './assets/company_logo/nvidia.jpg'
+import snoowball from './assets/company_logo/snoowball.jpg'
+import tensorflow from './assets/tech_logo/tensorflow.jpg';
+import opencv from './assets/tech_logo/opencv.jpg';
+import cLogo from './assets/tech_logo/c.jpg';
+import cssLogo from './assets/tech_logo/css.png'
+import postmanLogo from './assets/tech_logo/postman.jpg'
+import AbesitLogo from './assets/education_logo/Abesit.jpg'
+import atalLogo from './assets/education_logo/atal adarsh.jpg'
+import BaljyotiLogo from './assets/education_logo/Baljyoti.jpg'
+
+export const SkillsInfo = [
+  {
+    title: 'Frontend',
+    skills: [
+      { name: 'HTML', logo: htmlLogo },
+      { name: 'CSS', logo: cssLogo },
+      { name: 'JavaScript', logo: javascriptLogo },
+      { name: 'Reactjs', logo: reactjsLogo },
+    ],
+  },
+  {
+    title: 'Backend',
+    skills: [
+      { name: 'Node.js', logo: nodejsLogo },
+      { name: 'Express', logo: expressjsLogo },
+      { name: 'MongoDB', logo: mongodbLogo },
+    ],
+  },
+  {
+    title: 'Languages',
+    skills: [
+      { name: 'C', logo: cLogo },
+      { name: 'C++', logo: cppLogo },
+      { name: 'Java', logo: javaLogo },
+      { name: 'Python', logo: pythonLogo },
+    ],
+  },
+  {
+    title: 'AI/ML',
+    skills: [
+      { name: 'Opencv', logo: opencv }, 
+      { name: 'TensorFlow', logo: tensorflow }, 
+    ],
+  },
+  {
+    title: 'Version Control & Collaboration',
+    skills: [
+      { name: 'Git', logo: gitLogo },
+      { name: 'GitHub', logo: githubLogo },
+    ],
+  },
+  {
+    title: 'API Tools',
+    skills: [
+      { name: 'Postman', logo: postmanLogo },
+    ],
+  },
+];
+
+  export const experiences = [
+    {
+      id: 0,
+      role: "Web Development Intern",
+      company: "Snowball Media",
+      date: "June 2025 - July 2025",
+      desc: "Contributed to the design, development, and maintenance of web applications using MERN stack (MongoDB, Express.js, React.js, Node.js). Assisted in debugging, testing, and deploying project modules to ensure optimal functionality. Delivered front-end web application features for three clients, including an e-commerce platform, resulting in 20% faster page load times and a 15% increase in user engagement. Collaborated with senior developers and mentors to deliver impactful solutions and build a robust technical portfolio.",
+      img: snoowball,
+      skills: [
+        "MongoDB",
+        "Express.js",
+        "React.js",
+        "Node.js",
+      ],
+    },
+    {
+      id: 1,
+      role: "GRIL TRAINEE",
+      company: "NVIDIA",
+      date: "November 2024",
+      desc: "Developed an AI-powered system for real-time detection of PPE violations using Python and OpenCV. Designed and implemented vision-based speed monitoring systems. Enhanced Convolutional Neural Network (CNN) architectures, improving model accuracy, data quality, and processing speed.",
+      img: nvidia,
+      skills: [
+        "Python",
+        "OpenCV",
+        "CNN",
+      ],
+    },
+  ];
+  
+  export const education = [
+    {
+      id: 0,
+      school: "ABES Institute of Technology",
+      date: "2022 - 2026",
+      grade: "CGPA: 8.234",
+      desc: "", // Description not provided in resume crop
+      degree: "Bachelor Of Technology Computer Science & Engineering",
+      img: AbesitLogo,
+    },
+    {
+      id: 1,
+      school: "Atal Adarsh Bal Vidyalaya, New Delhi",
+      date: "2021 - 2022",
+      grade: "CBSE Marks: 88.6%",
+      desc: "", // Description not provided in resume crop
+      degree: "Intermediate",
+      img: atalLogo,
+    },
+    {
+      id: 2,
+      school: "BalJyoti Public School, Ghaziabad",
+      date: "2019 - 2020",
+      grade: "CBSE Marks: 86.6%",
+      desc: "", // Description not provided in resume crop
+      degree: "High School",
+      img: BaljyotiLogo,
+    },
+  ];
+  
+  export const projects = [
+    {
+      id: 0,
+      title: "Expense Tracker",
+      description:
+        "Developed a full-stack web application to efficiently monitor and manage daily income and expenditures. The system dynamically updates overall expense records based on incoming or outgoing transactions.",
+      tags: ["MongoDB", "Express.js", "Node.js", "React.js"],
+      github: null, // No GitHub link provided in resume
+      webapp: null, // No webapp link provided in resume
+    },
+    {
+      id: 1,
+      title: "Image Detection & Recognition",
+      description:
+        "Designed and implemented a deep learning solution for multi-object detection and classification in images. Leveraged Convolutional Neural Networks (CNNs) for robust feature extraction, with performance enhanced through strategic data augmentation techniques—resulting in high high model accuracy.",
+      tags: ["Python", "OpenCV", "CNN", "YOLO"],
+      github: null, // No GitHub link provided in resume
+      webapp: null, // No webapp link provided in resume
+    },
+  ];  
