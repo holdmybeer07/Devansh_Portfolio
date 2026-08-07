@@ -25,9 +25,9 @@ const About = () => {
             <span className="text-white">I am a </span>
             <ReactTypingEffect
               text={[
-                'Data Analyst',
-                'Python Automation Developer',
                 'Software Engineer',
+                'Web Developer',
+                'AI/ML Enthusiast',
                 'Problem Solver',
               ]}
               speed={100}
