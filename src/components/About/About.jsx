@@ -48,7 +48,7 @@ const About = () => {
             by hand.
           </p>
           {/* Resume Button */}
-
+          
             href={Resume}
             download="Devansh_Singh_Resume.pdf"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105 shadow-maroon-glow"
