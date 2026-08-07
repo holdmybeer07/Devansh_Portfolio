@@ -28,6 +28,17 @@ import streamlitLogo from './assets/tech_logo/streamlit.png';
 
 export const SkillsInfo = [
   {
+    title: 'Data & Automation',
+    skills: [
+      { name: 'Python', logo: pythonLogo },
+      { name: 'Pandas', logo: pandasLogo },
+      { name: 'NumPy', logo: numpyLogo },
+      { name: 'SQL', logo: sqlLogo },
+      { name: 'Plotly', logo: plotlyLogo },
+      { name: 'Streamlit', logo: streamlitLogo },
+    ],
+  },
+  {
     title: 'Frontend',
     skills: [
       { name: 'HTML', logo: htmlLogo },
