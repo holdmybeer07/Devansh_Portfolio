@@ -98,7 +98,7 @@ export const SkillsInfo = [
     img: preplyLogo,
     skills: [
       "Python",
-      "Sql",
+      "SQL",
       "Java",
       "DSA",
       "Teaching",
