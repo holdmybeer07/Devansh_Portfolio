@@ -1,7 +1,7 @@
 import React from 'react';
 import ReactTypingEffect from 'react-typing-effect';
 import Tilt from 'react-parallax-tilt';
-import profileImage from '../../assets/profile2.png';
+import profileImage from '../../assets/DevanshPhoto.jpeg';
 import Resume from '../../assets/DevanshSinghResume_CSE (2).pdf';
 const About = () => {
   return (
