@@ -25,6 +25,8 @@ import numpyLogo from './assets/tech_logo/numpy.png';
 import sqlLogo from './assets/tech_logo/sql.png';
 import plotlyLogo from './assets/tech_logo/plotly.png';
 import streamlitLogo from './assets/tech_logo/streamlit.png';
+import mctLogo from './assets/company_logo/mct.png';
+import preplyLogo from './assets/company_logo/preply.png';
 
 export const SkillsInfo = [
   {
@@ -87,34 +89,62 @@ export const SkillsInfo = [
 ];
 
   export const experiences = [
-    {
-      id: 0,
-      role: "Web Development Intern",
-      company: "Snowball Media",
-      date: "June 2025 - July 2025",
-      desc: "Contributed to the design, development, and maintenance of web applications using MERN stack (MongoDB, Express.js, React.js, Node.js). Assisted in debugging, testing, and deploying project modules to ensure optimal functionality. Delivered front-end web application features for three clients, including an e-commerce platform, resulting in 20% faster page load times and a 15% increase in user engagement. Collaborated with senior developers and mentors to deliver impactful solutions and build a robust technical portfolio.",
-      img: snoowball,
-      skills: [
-        "MongoDB",
-        "Express.js",
-        "React.js",
-        "Node.js",
-      ],
-    },
-    {
-      id: 1,
-      role: "GRIL TRAINEE",
-      company: "NVIDIA",
-      date: "November 2024",
-      desc: "Developed an AI-powered system for real-time detection of PPE violations using Python and OpenCV. Designed and implemented vision-based speed monitoring systems. Enhanced Convolutional Neural Network (CNN) architectures, improving model accuracy, data quality, and processing speed.",
-      img: nvidia,
-      skills: [
-        "Python",
-        "OpenCV",
-        "CNN",
-      ],
-    },
-  ];
+  {
+    id: 0,
+    role: "Coding & DSA Mentor / Online Coding Tutor",
+    company: "Preply & Connect 2 Learn",
+    date: "March 2026 - Present",
+    desc: "Independently manage live remote coding sessions, diagnosing technical gaps in real time and adapting explanations to each learner's background and pace. Design structured technical worksheets and documentation to simplify complex programming concepts for learners across skill levels.",
+    img: preplyLogo,
+    skills: [
+      "Java",
+      "DSA",
+      "Teaching",
+      "Technical Writing",
+    ],
+  },
+  {
+    id: 1,
+    role: "Software Testing Engineer Intern",
+    company: "MCT India Infotech Pvt. Ltd.",
+    date: "October 2025 - March 2026",
+    desc: "Designed and executed manual test cases to troubleshoot and validate web application functionality across multiple releases. Documented bugs and tracked issue resolution in Jira, collaborating closely with developers to improve system reliability. Performed regression testing and contributed to process documentation that improved overall test coverage.",
+    img: mctLogo,
+    skills: [
+      "Manual Testing",
+      "Regression Testing",
+      "Jira",
+      "QA Documentation",
+    ],
+  },
+  {
+    id: 2,
+    role: "Web Development Intern",
+    company: "Snowball Media",
+    date: "June 2025 - July 2025",
+    desc: "Contributed to the design, development, and maintenance of web applications using MERN stack (MongoDB, Express.js, React.js, Node.js). Assisted in debugging, testing, and deploying project modules to ensure optimal functionality. Delivered front-end web application features for three clients, including an e-commerce platform, resulting in 20% faster page load times and a 15% increase in user engagement. Collaborated with senior developers and mentors to deliver impactful solutions and build a robust technical portfolio.",
+    img: snoowball,
+    skills: [
+      "MongoDB",
+      "Express.js",
+      "React.js",
+      "Node.js",
+    ],
+  },
+  {
+    id: 3,
+    role: "GRIL TRAINEE",
+    company: "NVIDIA",
+    date: "November 2024",
+    desc: "Developed an AI-powered system for real-time detection of PPE violations using Python and OpenCV. Designed and implemented vision-based speed monitoring systems. Enhanced Convolutional Neural Network (CNN) architectures, improving model accuracy, data quality, and processing speed.",
+    img: nvidia,
+    skills: [
+      "Python",
+      "OpenCV",
+      "CNN",
+    ],
+  },
+];
   
   export const education = [
     {
