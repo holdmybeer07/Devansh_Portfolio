@@ -20,6 +20,11 @@ import postmanLogo from './assets/tech_logo/postman.jpg'
 import AbesitLogo from './assets/education_logo/Abesit.jpg'
 import atalLogo from './assets/education_logo/atal adarsh.jpg'
 import BaljyotiLogo from './assets/education_logo/Baljyoti.jpg'
+import pandasLogo from './assets/tech_logo/pandas.png';
+import numpyLogo from './assets/tech_logo/numpy.png';
+import sqlLogo from './assets/tech_logo/sql.png';
+import plotlyLogo from './assets/tech_logo/plotly.png';
+import streamlitLogo from './assets/tech_logo/streamlit.png';
 
 export const SkillsInfo = [
   {
