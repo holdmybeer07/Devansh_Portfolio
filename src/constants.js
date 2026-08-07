@@ -97,6 +97,8 @@ export const SkillsInfo = [
     desc: "Independently manage live remote coding sessions, diagnosing technical gaps in real time and adapting explanations to each learner's background and pace. Design structured technical worksheets and documentation to simplify complex programming concepts for learners across skill levels.",
     img: preplyLogo,
     skills: [
+      "Python",
+      "Sql",
       "Java",
       "DSA",
       "Teaching",
