@@ -153,7 +153,7 @@ export const SkillsInfo = [
       id: 0,
       school: "ABES Institute of Technology",
       date: "2022 - 2026",
-      grade: "CGPA: 8.234",
+      grade: "CGPA: 8.35",
       desc: "", // Description not provided in resume crop
       degree: "Bachelor Of Technology Computer Science & Engineering",
       img: AbesitLogo,
