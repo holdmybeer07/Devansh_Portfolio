@@ -179,22 +179,31 @@ export const SkillsInfo = [
   ];
   
   export const projects = [
-    {
-      id: 0,
-      title: "Expense Tracker",
-      description:
-        "Developed a full-stack web application to efficiently monitor and manage daily income and expenditures. The system dynamically updates overall expense records based on incoming or outgoing transactions.",
-      tags: ["MongoDB", "Express.js", "Node.js", "React.js"],
-      github: null, // No GitHub link provided in resume
-      webapp: null, // No webapp link provided in resume
-    },
-    {
-      id: 1,
-      title: "Image Detection & Recognition",
-      description:
-        "Designed and implemented a deep learning solution for multi-object detection and classification in images. Leveraged Convolutional Neural Networks (CNNs) for robust feature extraction, with performance enhanced through strategic data augmentation techniques—resulting in high high model accuracy.",
-      tags: ["Python", "OpenCV", "CNN", "YOLO"],
-      github: null, // No GitHub link provided in resume
-      webapp: null, // No webapp link provided in resume
-    },
-  ];  
+  {
+    id: 0,
+    title: "Business Sales Analytics Dashboard",
+    description:
+      "Built an end-to-end analytics pipeline that cleans messy, inconsistent sales data (mixed date formats, missing values, duplicates) and surfaces it through an interactive dashboard. Implemented real-time filtering by region and date range, revenue trend analysis, and top-product breakdowns using Plotly visualizations deployed on Streamlit Cloud.",
+    tags: ["Python", "Pandas", "Streamlit", "Plotly"],
+    github: "https://github.com/devanshSinghEng/business-sales-analytics-dashboard",
+    webapp: "https://business-sales-dashboard-devansh.streamlit.app/",
+  },
+  {
+    id: 1,
+    title: "Sales Report Automation Tool",
+    description:
+      "Developed a script that automatically merges multiple inconsistent regional sales exports, standardizes formatting, and generates a consolidated multi-sheet Excel report with region, product, and customer summaries. Eliminated a manual, repetitive reporting task by automating data cleaning and aggregation end-to-end.",
+    tags: ["Python", "Pandas", "OpenPyXL"],
+    github: "https://github.com/devanshSinghEng/sales_report_automation",
+    webapp: null,
+  },
+  {
+    id: 2,
+    title: "AI-Powered Resume Analyzer",
+    description:
+      "Built a web application that parses resumes and scores them against a job description using TF-IDF vectorization and cosine similarity, with keyword extraction and skill-gap analysis.",
+    tags: ["Python", "Flask", "Scikit-learn", "NLP", "MySQL"],
+    github: null,
+    webapp: null,
+  },
+];
