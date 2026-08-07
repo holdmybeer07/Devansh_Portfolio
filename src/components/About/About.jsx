@@ -3,7 +3,6 @@ import ReactTypingEffect from 'react-typing-effect';
 import Tilt from 'react-parallax-tilt';
 import profileImage from '../../assets/profile2.png';
 import Resume from '../../assets/Devansh_Singh_Resume.pdf';
-
 const About = () => {
   return (
     <section
@@ -26,9 +25,9 @@ const About = () => {
             <span className="text-white">I am a </span>
             <ReactTypingEffect
               text={[
+                'Data Analyst',
+                'Python Automation Developer',
                 'Software Engineer',
-                'Web Developer',
-                'AI/ML Enthusiast',
                 'Problem Solver',
               ]}
               speed={100}
@@ -42,14 +41,15 @@ const About = () => {
           </h3>
           {/* About Me Paragraph */}
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
-            I’m a final-year Computer Science student passionate about building
-            scalable applications and solving real-world problems with code.
-            Skilled in full-stack development, AI/ML, and software design, I
-            enjoy creating impactful projects that blend creativity and
-            technology.
+            I'm a Computer Science graduate who turns messy, real-world data
+            into clear business insights and automates the repetitive work
+            around it. Skilled in Python, SQL, and building interactive
+            dashboards with Pandas, Plotly, and Streamlit, I enjoy finding the
+            story hidden in raw data and the workflow that shouldn't be done
+            by hand.
           </p>
           {/* Resume Button */}
-          <a
+          
             href={Resume}
             download="Devansh_Singh_Resume.pdf"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105 shadow-maroon-glow"
@@ -60,7 +60,6 @@ const About = () => {
             DOWNLOAD CV
           </a>
         </div>
-
         {/* Right Side */}
         <div className="md:w-1/2 flex justify-center md:justify-end">
           <Tilt
@@ -83,5 +82,4 @@ const About = () => {
     </section>
   );
 };
-
 export default About;
