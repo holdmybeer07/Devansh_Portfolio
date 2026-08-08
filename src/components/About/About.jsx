@@ -2,7 +2,7 @@ import React from 'react';
 import ReactTypingEffect from 'react-typing-effect';
 import Tilt from 'react-parallax-tilt';
 import profileImage from '../../assets/DevanshPhoto.jpeg';
-import Resume from '../../assets/DevanshSinghResume_CSE (2).pdf';
+import Resume from '../../assets/DevanshSinghResume_B_TECHCompScience.pdf';
 const About = () => {
   return (
     <section
@@ -51,7 +51,7 @@ const About = () => {
           {/* Resume Button */}
             <a
             href={Resume}
-            download="Devansh_Singh_Resume.pdf"
+            download="DevanshSinghResume_B_TECHCompScience.pdf"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105 shadow-maroon-glow"
             style={{
               background: 'linear-gradient(90deg, #800000, #cc0000)', /* maroon gradient */
